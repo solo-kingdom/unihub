@@ -96,4 +96,4 @@ openspec/               规格与变更记录
 
 - 元数据默认写入当前工作目录的 `data/unihub-meta.db`，启动前需保证 `data/` 可写。
 - 服务无内置鉴权，且默认监听全部网卡；只应部署在可信网络中。
-- 本仓库暂未声明开源许可证。
+- 许可证：[MITNC-1.1](LICENSE)（MIT + No Capture License）。
